@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ich",
+    "label": "Ich",
+    "enabled": true,
+    "salutation": "Herr",
+    "firstName": "Max",
+    "lastName": "Mustermann",
+    "email": "max.mustermann@example.com",
+    "street": "Musterstraße",
+    "houseNumber": "12",
+    "zip": "10115",
+    "city": "Berlin",
+    "birthDate": "15.05.1995",
+    "phone": "+49 170 1234567"
+  },
+  {
+    "id": "mama",
+    "label": "Mama",
+    "enabled": true,
+    "salutation": "Frau",
+    "firstName": "Erika",
+    "lastName": "Mustermann",
+    "email": "erika.mustermann@example.com",
+    "street": "Musterstraße",
+    "houseNumber": "12",
+    "zip": "10115",
+    "city": "Berlin",
+    "birthDate": "03.11.1968",
+    "phone": "+49 170 2345678"
+  },
+  {
+    "id": "papa",
+    "label": "Papa",
+    "enabled": true,
+    "salutation": "Herr",
+    "firstName": "Hans",
+    "lastName": "Mustermann",
+    "email": "hans.mustermann@example.com",
+    "street": "Musterstraße",
+    "houseNumber": "12",
+    "zip": "10115",
+    "city": "Berlin",
+    "birthDate": "21.08.1965",
+    "phone": "+49 170 3456789"
+  },
+  {
+    "id": "geschwister1",
+    "label": "Geschwister 1",
+    "enabled": false,
+    "salutation": "Frau",
+    "firstName": "Lisa",
+    "lastName": "Mustermann",
+    "email": "lisa.mustermann@example.com",
+    "street": "Nebenstraße",
+    "houseNumber": "4a",
+    "zip": "80331",
+    "city": "München",
+    "birthDate": "10.02.1999",
+    "phone": "+49 170 4567890"
+  }
+]

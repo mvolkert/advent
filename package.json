@@ -1,0 +1,23 @@
+{
+  "name": "advent-sweepstakes-suite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Playwright-Automation-Suite für deutsche Adventskalender-Gewinnspiele mit Multi-Profil, HITL und optionalem LLM-Quiz-Solver",
+  "scripts": {
+    "advent": "tsx src/cli.ts",
+    "list": "tsx src/cli.ts --list",
+    "scan-quiz": "tsx src/cli.ts --scan-quiz",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "playwright": "^1.65.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}

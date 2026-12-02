@@ -1,0 +1,7 @@
+node_modules/
+profiles.json
+data/
+.env
+dist/
+playwright-report/
+test-results/
